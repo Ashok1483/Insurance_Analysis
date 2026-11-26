@@ -39,7 +39,7 @@ This project is an interactive Power BI dashboard developed to analyze insurance
 To analyze insurance policy and claims data, identify important business metrics, and present insights through interactive visualizations.
 
 ## How to View the Project
-1. Download the `.pbit` file.
+1. Download the (https://github.com/Ashok1483/Insurance_Analysis/blob/main/insurnace%20project%202.pbix) file.
 2. Open it using Power BI Desktop.
 3. Provide the required data source if prompted.
 4. Explore the dashboard using the available filters.
